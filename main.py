@@ -1,4 +1,5 @@
 # Exact set cover: rarest-element branching over Python bitmasks.
+# Branching picks the uncovered element with the fewest covering sets.
 import os,sys
 sys.setrecursionlimit(10000)
 def solve_one(U,masks):
